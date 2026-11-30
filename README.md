@@ -2,6 +2,8 @@
 
 TypeScript ile yazılmış, katmanlı (MVVM tarzı) klasör yapısına sahip React Native örnek uygulaması. `useState`, `useEffect` ve `useRef` hooklarının kullanımını farklı ekranlarla gösterir.
 
+![Uygulama ekrani](docs/ekran.png)
+
 ## Klasör Yapısı
 
 ```
